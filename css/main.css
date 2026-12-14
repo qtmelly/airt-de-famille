@@ -90,10 +90,11 @@ strong {
 
 .section1 {
   position: relative;
-  height: 100vh;
   top: 0;
   left: 0;
   z-index: -1;
+  min-height: 100vh;
+  padding-bottom: 70px;
 }
 
 .decouvrir {
@@ -109,11 +110,15 @@ strong {
 .ligne {
   position: absolute;
   width: 100%;
-  bottom: 38%;
+  bottom: 0;
+  object-fit: cover;
+  height: 70px;
 }
 
 .horaires {
   background-color: var(--jaune-);
+  display: flex;
+  flex-direction: column;
 }
 
 @media screen and (width >=768px) {
@@ -130,60 +135,48 @@ strong {
   }
 
   .textes {
-    display: flex;
-    flex-direction: column;
-    position: relative;
-
-    align-items: start;
     gap: 10px;
+    padding: 40px 24px;
   }
 
   h1 {
-    font-weight: 800;
     font-size: 30px;
-    color: var(--blanc);
-    font-family: "ExtraBold", sans-serif;
   }
-
   h2 {
-    font-family: "Permanent Marker";
-    color: var(--blanc);
     font-size: 40px;
   }
   h3 {
-    color: var(--blanc);
     font-size: 18px;
-    font-weight: 400;
-    font-family: "Figtree", sans-serif;
   }
-
   .decouvrir {
-    background-color: var(--noir);
-    color: var(--blanc);
-    font-weight: 700;
-    border: none;
-    font-size: 15px;
     padding: 16px 30px;
   }
   .video {
     position: absolute;
     width: 100%;
-    height: 100%;
   }
 
+  .section1 {
+    padding-bottom: 90px;
+  }
   .ligne {
-    position: relative;
-    width: 100%;
-    bottom: -80%;
-    height: 80px;
+    height: 90px;
   }
 }
 
 @media screen and (width >=1024px) {
-  .ligne {
-    position: absolute;
-    width: 100%;
-    bottom: -90px;
-    height: 70px;
+  .textes {
+    max-width: 700px;
+    padding: 60px 114px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+  h2 {
+    font-size: 22px;
+  }
+  h3 {
+    font-size: 12px;
   }
 }
