@@ -1,0 +1,189 @@
+:root {
+  --jaune-: #feea0f;
+  --noir: #000000;
+  --gris-foncé: #333333;
+  --blanc: #ffffff;
+  --gris-clair: #f4f4f4;
+  --noir-blue-foncé: #1f2124;
+  --gris: #6b6b6b;
+  --rose: #f5b1b8;
+  --vert: #3fab6d;
+  --bleu: #66c4ec;
+  --violet: #4e366d;
+  --rouge-orange: #eb5b5a;
+  --magenta: #a52381;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+}
+header {
+  display: flex;
+  font-family: "Figtree", sans-serif;
+  justify-content: space-between;
+}
+
+.accueil {
+  display: none;
+}
+
+#tickets {
+  background-color: var(--noir);
+  color: var(--blanc);
+  border: none;
+  height: 50px;
+  padding: 13px 45px;
+}
+
+.home {
+  font-weight: 400;
+  font-size: 17px;
+}
+
+.video {
+  position: absolute;
+  width: 100%;
+  height: 50%;
+  object-fit: cover;
+}
+
+.textes {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  align-items: start;
+  gap: 20px;
+}
+
+h1 {
+  font-weight: 800;
+  font-size: 20px;
+  color: var(--blanc);
+  font-family: "ExtraBold", sans-serif;
+}
+
+h2 {
+  font-family: "Permanent Marker";
+  color: var(--blanc);
+  font-size: 18px;
+}
+
+h3 {
+  color: var(--blanc);
+  font-size: 10px;
+  font-weight: 400;
+  font-family: "Figtree", sans-serif;
+}
+
+strong {
+  font-weight: 700;
+}
+
+.section1 {
+  position: relative;
+  height: 100vh;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.decouvrir {
+  background-color: var(--noir);
+  color: var(--blanc);
+  font-weight: 700;
+  border: none;
+  font-size: 15px;
+  padding: 10px 10px;
+  font-family: "Figtree", sans-serif;
+}
+
+.ligne {
+  position: absolute;
+  width: 100%;
+  bottom: 38%;
+}
+
+.horaires {
+  background-color: var(--jaune-);
+}
+
+@media screen and (width >=768px) {
+  .logo {
+    display: none;
+  }
+
+  .accueil {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 24px;
+  }
+
+  .textes {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+
+    align-items: start;
+    gap: 10px;
+  }
+
+  h1 {
+    font-weight: 800;
+    font-size: 30px;
+    color: var(--blanc);
+    font-family: "ExtraBold", sans-serif;
+  }
+
+  h2 {
+    font-family: "Permanent Marker";
+    color: var(--blanc);
+    font-size: 40px;
+  }
+  h3 {
+    color: var(--blanc);
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Figtree", sans-serif;
+  }
+
+  .decouvrir {
+    background-color: var(--noir);
+    color: var(--blanc);
+    font-weight: 700;
+    border: none;
+    font-size: 15px;
+    padding: 16px 30px;
+  }
+  .video {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+  }
+
+  .ligne {
+    position: relative;
+    width: 100%;
+    bottom: -80%;
+    height: 80px;
+  }
+}
+
+@media screen and (width >=1024px) {
+  .ligne {
+    position: absolute;
+    width: 100%;
+    bottom: -90px;
+    height: 70px;
+  }
+}
