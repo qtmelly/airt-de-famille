@@ -30,8 +30,12 @@ body {
 }
 header {
   display: flex;
+  position: fixed;
   font-family: "Figtree", sans-serif;
   justify-content: space-between;
+  background-color: var(--blanc);
+  z-index: 4;
+  width: 100%;
 }
 
 .accueil {
@@ -66,6 +70,7 @@ main {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  z-index: -1;
 }
 
 .textes {
@@ -106,7 +111,6 @@ strong {
   position: relative;
   top: 0;
   left: 0;
-  z-index: -1;
   padding-bottom: 70px;
 }
 
@@ -118,6 +122,7 @@ strong {
   font-size: 15px;
   font-family: "Figtree", sans-serif;
   transition: background 1s ease;
+  z-index: 1;
 }
 
 .decouvrir:hover {
@@ -184,6 +189,7 @@ strong {
   font-size: 18px;
   font-weight: 800;
   padding: 8px 10px;
+  width: max-content;
 }
 
 .noel {
@@ -193,6 +199,7 @@ strong {
   color: var(--blanc);
   padding: 8px 10px;
   box-shadow: 5px 5px 0px 0px #00000059;
+  width: max-content;
 }
 
 .joursetheures {
@@ -216,6 +223,7 @@ strong {
 .semaine {
   display: flex;
   flex-direction: column;
+  width: 100%;
 }
 
 .reservation {
@@ -473,15 +481,16 @@ strong {
 
 .visuel {
   position: relative;
+  width: max-content;
 }
 
 .legende {
   position: absolute;
   color: var(--blanc);
   background-color: var(--noir);
-  bottom: 10px;
+  bottom: 5px;
   max-width: 50%;
-  left: 40px;
+  left: 6px;
   padding: 4px 8px;
   border: none;
   font-size: 11px;
@@ -489,7 +498,7 @@ strong {
 }
 
 .logo-festival {
-  width: 100%;
+  max-width: 100%;
 }
 
 .festival-contenu {
@@ -510,22 +519,168 @@ strong {
   font-weight: 700;
 }
 
-footer{
-
+footer {
+  background-color: var(--noir);
 }
 
-.adresse-email{
+.adresse-email {
   padding: 40px 24px;
-  background-color: var(--noir);
   display: flex;
   flex-direction: column;
   gap: 30px;
+  font-family: "Figtree", sans-serif;
 }
 
-.actualite{
+.actualite {
+  color: var(--blanc);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+input.e-mail {
+  background-color: var(--noir);
+  border: none;
+  border-bottom: 1px solid var(--blanc);
+  padding: 8px;
+  gap: 8px;
+  width: 100%;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+input.e-mail::placeholder {
   color: var(--blanc);
 }
 
+.boitemail {
+  display: flex;
+  flex-direction: column;
+  color: var(--blanc);
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.pub {
+  display: flex;
+  flex-direction: row;
+  font-family: "Figtree", sans-serif;
+  gap: 8px;
+}
+
+input.checkbox {
+  background-color: var(--blanc);
+  border: none;
+  width: 14px;
+  height: 14px;
+}
+
+.submit {
+  background-color: var(--jaune-);
+  color: var(--noir);
+  letter-spacing: 2px;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 13px 22px;
+  border: none;
+}
+
+.informations {
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr;
+  font-family: "Figtree", sans-serif;
+  padding: 40px 24px;
+  gap: 40px;
+}
+
+.boite {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.lefestival {
+  font-family: "Figtree", sans-serif;
+  color: var(--blanc);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.p {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: var(--blanc);
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 22px;
+  letter-spacing: 1.08px;
+}
+
+.lesboutons {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 60%;
+}
+
+.contact {
+  background-color: var(--jaune-);
+  color: var(--noir);
+  padding: 13px 22px;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: none;
+}
+
+.presse {
+  background-color: var(--noir);
+  color: var(--blanc);
+  padding: 13px 22px;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: 2px solid var(--blanc);
+}
+
+.boutons5 {
+  display: flex;
+  gap: 10px;
+}
+
+.boitecarre {
+  background-color: var(--noir);
+  color: var(--blanc);
+  padding: 8px;
+  border: 1px solid var(--blanc);
+  font-weight: 700;
+  font-size: 11px;
+  line-height: 14px;
+  letter-spacing: 1.5px;
+}
+
+.final-de-la-page {
+  display: flex;
+  flex-direction: column;
+  color: var(--blanc);
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 19px;
+  gap: 10px;
+}
+
+.logo-footer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 24px;
+}
 @media screen and (width >=768px) {
   .logo {
     display: none;
@@ -598,11 +753,13 @@ footer{
     width: 50%;
   }
 
-  .legende {
-    bottom: 5%;
-    max-width: 24%;
-    left: 30%;
-    padding: 4px 8px;
+  .submit {
+    width: 50%;
+  }
+
+  .informations {
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
   }
 }
 
@@ -697,20 +854,13 @@ footer{
   .decouvrir-festival {
     width: 60%;
   }
-
-  .legende {
-    bottom: 5%;
-    max-width: 100%;
-    left: 15%;
-    padding: 4px 8px;
-  }
 }
 
-@media screen and (width >= 1440px) {
+@media screen and (width >= 1578px) {
   .legende {
     bottom: 5%;
     max-width: 100%;
-    left: 27%;
+    left: 32%;
     padding: 4px 8px;
   }
 }
