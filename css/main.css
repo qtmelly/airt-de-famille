@@ -510,6 +510,22 @@ strong {
   font-weight: 700;
 }
 
+footer{
+
+}
+
+.adresse-email{
+  padding: 40px 24px;
+  background-color: var(--noir);
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.actualite{
+  color: var(--blanc);
+}
+
 @media screen and (width >=768px) {
   .logo {
     display: none;
