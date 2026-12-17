@@ -35,50 +35,6 @@ header {
   background-color: var(--blanc);
   z-index: 4;
   width: 100%;
-<<<<<<< HEAD
-}
-
-.popupactive {
-  display: flex;
-}
-.popupinactive {
-  display: none;
-}
-
-.accueil {
-  display: none;
-}
-
-.ligne {
-  width: 100%;
-  object-fit: cover;
-  height: 70px;
-}
-
-.line-burger {
-  width: 40px;
-  height: 4px;
-  background-color: var(--blanc);
-}
-
-.logo-burger {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 1rem;
-  background-color: var(--noir);
-  width: 20%;
-  border: none;
-}
-
-.popupactive {
-  display: flex;
-}
-.popupinactive {
-  display: none;
-=======
->>>>>>> 86aff4e04c71ac4a21339498df9ce9a238e21d98
 }
 
 .accueil {
@@ -110,11 +66,6 @@ main {
   font-size: 17px;
 }
 
-<<<<<<< HEAD
-footer {
-  background-color: var(--noir);
-  padding: 40px 24px;
-=======
 .video {
   position: absolute;
   width: 100%;
@@ -173,7 +124,6 @@ strong {
   font-family: "Figtree", sans-serif;
   transition: background 1s ease;
   z-index: 1;
->>>>>>> 86aff4e04c71ac4a21339498df9ce9a238e21d98
 }
 
 .adresse-email {
@@ -191,9 +141,6 @@ strong {
   line-height: 19px;
 }
 
-<<<<<<< HEAD
-input.e-mail {
-=======
 .decembre {
   background-color: var(--jaune-);
   border-right: 3px solid var(--noir);
@@ -257,7 +204,6 @@ input.e-mail {
   font-family: "Figtree", sans-serif;
   font-size: 15px;
   font-weight: 700;
->>>>>>> 86aff4e04c71ac4a21339498df9ce9a238e21d98
   background-color: var(--noir);
   border: none;
   border-bottom: 1px solid var(--blanc);
@@ -429,10 +375,6 @@ input.checkbox {
 .footer-bas {
   display: flex;
   flex-direction: column;
-<<<<<<< HEAD
-  align-items: flex-start;
-  gap: 16px;
-=======
   border: 2px solid var(--noir);
   width: 100%;
 }
@@ -578,7 +520,6 @@ input.e-mail {
 
 input.e-mail::placeholder {
   color: var(--blanc);
->>>>>>> 86aff4e04c71ac4a21339498df9ce9a238e21d98
 }
 
 .boitemail {
@@ -725,8 +666,6 @@ input.checkbox {
     justify-content: center;
     padding: 6px 24px;
   }
-<<<<<<< HEAD
-=======
 
   .textes {
     width: 100%;
@@ -795,7 +734,6 @@ input.checkbox {
     grid-template-columns: 1fr 1fr 1fr;
     grid-template-rows: 1fr 1fr;
   }
->>>>>>> 86aff4e04c71ac4a21339498df9ce9a238e21d98
 }
 
 @media screen and (width >=1024px) {
@@ -803,10 +741,6 @@ input.checkbox {
     display: none;
   }
 
-<<<<<<< HEAD
-  .logo-burger {
-    display: none;
-=======
   h1 {
     font-size: 30px;
   }
@@ -900,6 +834,5 @@ input.checkbox {
     max-width: 100%;
     left: 32%;
     padding: 4px 8px;
->>>>>>> 86aff4e04c71ac4a21339498df9ce9a238e21d98
   }
 }
