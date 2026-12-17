@@ -1,8 +1,11 @@
 .tariff {
   text-align: center;
-  padding-top: 20px;
+  padding-top: 70px;
 }
+
 .titre-page {
+  font-family: "Permanent Marker", cursive;
+  color: black;
   font-size: 2.25rem;
   line-height: 40px;
   margin-bottom: 28px;
@@ -15,12 +18,10 @@
   margin: 0 auto;
   text-align: center;
 }
-.troisfacons h2 {
-  text-wrap: wrap;
+.trois-facons {
+  color: var(--noir);
+  font-family: "Figtree", sans-serif;
   font-weight: 400;
-  font-size: 1.875rem;
-  line-height: 1.15;
-  margin-bottom: 16px;
 }
 .intro {
   font-size: 1rem;
@@ -42,13 +43,13 @@
     transform 0.25s ease;
 }
 .spoiler-jaune {
-  background: yellow;
+  background-color: #feea0f;
 }
 .spoiler-blanc {
-  background: var(--blanc);
+  background-color: var(--blanc);
 }
 .spoiler-bleu {
-  background: var(--bleu);
+  background-color: var(--bleu);
 }
 .spoiler:hover {
   transform: translateY(-2px);
@@ -154,6 +155,10 @@
   padding: 4px 16px 18px;
   animation: deplier 0.3s ease;
 }
+
+#burger-toggle {
+  display: none;
+}
 @keyframes deplier {
   from {
     opacity: 0;
@@ -170,6 +175,8 @@
   margin-bottom: 16px;
 }
 .reserver-creneau {
+  color: var(--noir);
+  font-family: "Figtree", sans-serif;
   font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 2px;
@@ -188,15 +195,15 @@
   transform: translateX(4px);
 }
 
+fieldset {
+  border: none;
+}
+
 .reservationn {
-  background-color: yellow;
+  background-color: #feea0f;
   padding: 60px 20px 56px;
 }
-.reservation > * {
-  max-width: 1152px;
-  margin-left: auto;
-  margin-right: auto;
-}
+
 .titre-marker {
   font-family: "Permanent Marker";
   font-size: 1.5rem;
@@ -204,11 +211,13 @@
   margin-bottom: 8px;
 }
 .resa-intro {
+  font-family: "Figtree", sans-serif;
   font-size: 1rem;
   line-height: 1.5;
   margin-bottom: 32px;
 }
 .carte-formulaire {
+  font-family: "Figtree", sans-serif;
   background: var(--blanc);
   border: 2px solid var(--noir);
   box-shadow: 8px 8px 0 var(--noir);
@@ -268,7 +277,7 @@
   background-color: var(--blanc);
 }
 .radio input:checked + label {
-  background-color: yellow;
+  background-color: #feea0f;
   font-weight: 800;
 }
 .radio input:checked + label .pastille {
@@ -410,26 +419,36 @@
   line-height: 1;
 }
 .btn-reserver {
+  background-color: var(--noir);
+  color: var(--blanc);
   padding: 14px 36px;
   line-height: 1.2;
-  box-shadow: none;
+  border: none;
   align-self: flex-start;
+  transition:
+    transform 0.4s ease,
+    background-color 0.4s ease,
+    color 0.4s ease;
 }
 .btn-reserver:hover,
 .btn-reserver:focus-visible {
-  background: var(--jaune);
-  color: var(--noir);
-  border-color: var(--noir);
-  transform: translateY(-2px);
-}
-.btn-reserver:active {
-  transform: translateY(0);
+  background-color: #feea0f;
+  color: var(--noir-);
+  transform: scale(1.1);
 }
 
-/* ===== Tablette (Grid) ===== */
+.titre-marker {
+  font-family: "Permanent Marker";
+  font-weight: 500;
+  color: var(--noir);
+  font-size: 2.84rem;
+  line-height: 1;
+}
+
 @media (min-width: 768px) {
   .troisfacons {
-    padding: 64px 24px 80px;
+    padding: 40px 24px;
+    width: 100%;
   }
   .intro {
     max-width: 29rem;
@@ -493,8 +512,7 @@
   }
 }
 
-/* ===== Desktop ===== */
-@media (min-width: 1024px) {
+@media (width: 1024px) {
   .tariff {
     padding-top: 16px;
   }
@@ -527,10 +545,6 @@
   }
   .reservation {
     padding: 96px 24px 96px;
-  }
-  .titre-marker {
-    font-size: 2.84rem;
-    line-height: 1;
   }
   .carte-formulaire {
     padding: 48px;

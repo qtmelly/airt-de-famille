@@ -21,8 +21,6 @@
     />
   </head>
   <body>
-    <a class="skip-link" href="#contenu">Aller au contenu</a>
-
     <header class="header">
       <a
         class="logo-link"
@@ -59,49 +57,53 @@
           </text>
         </svg>
       </a>
-      <input type="checkbox" id="burger-toggle" class="burger-toggle" />
-      <label class="logo-burger" for="burger-toggle">
-        <span class="sr-only">Ouvrir le menu</span>
+
+      <button
+        type="button"
+        class="logo-burger"
+        id="logoBurger"
+        aria-label="Ouvrir le menu"
+        aria-expanded="false"
+        aria-controls="popupBurger"
+      >
         <span class="burger-lignes" aria-hidden="true"
           ><span></span><span></span><span></span
         ></span>
-      </label>
-      <nav class="nav-principal" aria-label="Navigation principale">
-        <ul class="nav-liste">
-          <li><a class="nav-lien" href="../index.html">Accueil</a></li>
-          <li>
-            <a
-              class="nav-lien nav-bouton"
-              id="tickets"
-              href="tarifs.html"
-              aria-current="page"
-              >Billetterie</a
-            >
-          </li>
-        </ul>
+      </button>
+
+      <nav class="accueil" aria-label="Navigation principale">
+        <a class="lien-accueil" href="/index.html">ACCUEIL</a>
+        <a id="tickets" href="/pages/tarifs.html">BILLETTERIE</a>
+      </nav>
+
+      <nav
+        class="menu-mobile popupinactive"
+        id="popupBurger"
+        aria-label="Menu mobile"
+      >
+        <a class="lien-menu" href="accueil.html">ACCUEIL</a>
+        <a class="btn-menu" href="billetterie.html">BILLETTERIE</a>
       </nav>
     </header>
 
     <main id="contenu">
       <section class="tariff">
-        <h1 class="titre-page title-display">TARIFS</h1>
+        <h1 class="titre-page">TARIFS</h1>
       </section>
+
       <section>
         <img class="ligne" src="/assets/Bande damier.png" alt="bande damier" />
       </section>
 
       <section class="troisfacons" aria-labelledby="titre-facons">
-        <h2 id="titre-facons">TROIS FAÇONS DE VISITER</h2>
+        <h2 class="trois-facons">TROIS FAÇONS DE VISITER</h2>
         <p class="intro">
           Cette année, choisissez le rythme qui vous convient : créneau
           coupe-file, billet libre sans date, ou vendredi à 6€.
         </p>
 
         <div class="grande-boite-tarfis">
-          <details
-            class="spoiler spoiler-jaune visiteurstarifs un coupe-file"
-            open
-          >
+          <details class="spoiler spoiler-jaune" open>
             <summary>
               <span class="titre-bloc">
                 <span class="etiquette">COUPE-FILE</span>
@@ -146,9 +148,8 @@
                 <span class="billet-expo">VENDREDI PRIX MINI</span>
               </span>
               <span class="prix prix-promo"
-                ><s class="prix-barre">12€</s
-                ><span class="sr-only"> au lieu de </span
-                ><span class="prix-actuel">6€</span></span
+                ><s class="prix-barre">12€</s>
+                <span class="prix-actuel">6€</span></span
               >
               <span class="toggle" aria-hidden="true"></span>
             </summary>
@@ -165,9 +166,7 @@
       </section>
 
       <section class="reservationn" aria-labelledby="titre-resa">
-        <h2 id="titre-resa" class="titre-marker title-hand">
-          RÉSERVEZ VOTRE VISITE
-        </h2>
+        <h2 class="titre-marker">RÉSERVEZ VOTRE VISITE</h2>
         <p class="resa-intro">
           Choisissez votre formule, vos billets et votre créneau. Les champs
           marqués d'un * sont obligatoires.
@@ -380,7 +379,7 @@
                   >30€</output
                 >
               </p>
-              <button type="submit" class="btn btn-reserver">
+              <button type="submit" class="btn-reserver">
                 Je réserve ma visite !
               </button>
             </div>
@@ -485,6 +484,50 @@
     </footer>
 
     <section class="final-de-la-page">
+        <div class="boite">
+          <h2 class="lefestival">LE FESTIVAL</h2>
+
+          <a class="p" href="#">LA COLLECT D'OBJETS</a>
+          <a class="p" href="#">L'ÉDITION 2026</a>
+          <a class="p" href="#">LES ARTISTES</a>
+          <a class="p" href="#">L'HISTOIRE</a>
+          <a class="p" href="#">NOS ENGAGEMENTS</a>
+        </div>
+
+        <div class="boite">
+          <h2 class="lefestival">VISITER</h2>
+
+          <a class="p" href="#">TARIFS</a>
+          <a class="p" href="#">HORARIRES & ACCÈS</a>
+          <a class="p" href="#">EN FAMILLE</a>
+          <a class="p" href="#">FOOD & DRINK </a>
+          <a class="p" href="#">SHOP</a>
+          <a class="p" href="#">GROUPES & SCOLAIRES</a>
+          <a class="p" href="#">FAQ</a>
+        </div>
+
+        <div class="boite">
+          <h2 class="lefestival">VOUS ÊTES</h2>
+          <a class="p" href="#">UN ENSEIGNANT OU ANIMATEUR DU CHAMP SOCIAL</a>
+          <a class="p" href="#">UNE ENTREPRISE</a>
+          <a class="p" href="#">EN FAMILLE</a>
+        </div>
+
+        <div class="lesboutons">
+          <button class="contact">CONTACT</button>
+          <button class="presse">PRESSE</button>
+          <div class="boutons5">
+            <button class="boitecarre">IG</button>
+            <button class="boitecarre">FB</button>
+            <button class="boitecarre">TT</button>
+            <button class="boitecarre">IN</button>
+            <button class="boitecarre">WA</button>
+          </div>
+        </div>
+      </section>
+    </footer>
+
+    <div class="final-de-la-page">
       <div class="logo-footer">
         <svg
           width="160"
@@ -503,7 +546,7 @@
       </div>
 
       <p>Site web créé par <strong>metronomi</strong></p>
-    </section>
+    </div>
     <script>
       (function () {
         var b = document.getElementById("logoBurger"),

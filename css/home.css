@@ -13,33 +13,6 @@ body {
   margin: 0;
   padding: 0;
 }
-header {
-  display: flex;
-  position: fixed;
-  font-family: "Figtree", sans-serif;
-  justify-content: space-between;
-  background-color: var(--blanc);
-  z-index: 4;
-  width: 100%;
-}
-
-.line-burger {
-  width: 40px;
-  height: 4px;
-  background-color: var(--blanc);
-}
-
-.logo-burger {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 1rem;
-  background-color: var(--noir);
-
-  width: 20%;
-  border: none;
-}
 
 .popupactive {
   display: flex;
@@ -50,17 +23,6 @@ header {
 
 .accueil {
   display: none;
-}
-
-#tickets {
-  background-color: var(--noir);
-  color: var(--blanc);
-  border: none;
-  height: 70%;
-  padding: 13px 45px;
-  transition: background 1s ease;
-  text-decoration: none;
-  text-align: center;
 }
 
 #tickets:hover {
@@ -142,8 +104,6 @@ strong {
   background-color: var(--blanc);
   color: var(--noir);
 }
-
-
 
 .horaires {
   background-color: var(--jaune-);
@@ -780,7 +740,6 @@ input.checkbox {
 
   .accueil {
     display: flex;
-    gap: 40px;
     align-items: center;
     justify-content: center;
     padding: 6px 24px;

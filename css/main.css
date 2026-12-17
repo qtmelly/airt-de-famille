@@ -32,29 +32,49 @@ header {
   position: fixed;
   font-family: "Figtree", sans-serif;
   justify-content: space-between;
-  background-color: var(--blanc);
   z-index: 4;
   width: 100%;
+}
+
+.ligne {
+  width: 100%;
+  height: 50px;
 }
 
 .accueil {
   display: none;
 }
-
 #tickets {
   background-color: var(--noir);
   color: var(--blanc);
-  border: none;
-  height: 70%;
+  border-width: medium;
+  border-style: none;
+  border-color: currentcolor;
+  border-image: none;
   padding: 13px 45px;
-  transition: background 1s ease;
+  transition:
+    transform 0.4s ease,
+    background-color 0.4s ease,
+    color 0.4s ease;
   text-decoration: none;
   text-align: center;
+}
+
+.lien-accueil {
+  background-color: var(--blanc);
+  color: var(--noir);
+  text-decoration: none;
+  padding: 13px 45px;
+  transition:
+    transform 0.4s ease,
+    background-color 0.4s ease,
+    color 0.4s ease;
 }
 
 #tickets:hover {
   background-color: var(--jaune-);
   color: var(--noir);
+  transform: scale(1.1);
 }
 
 main {
@@ -66,12 +86,22 @@ main {
   font-size: 17px;
 }
 
-.video {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  z-index: -1;
+.logo-burger {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  background-color: var(--noir);
+
+  width: 20%;
+  border: none;
+}
+
+.burger-lignes {
+  width: 40px;
+  height: 4px;
+  background-color: var(--blanc);
 }
 
 .textes {
@@ -607,17 +637,6 @@ input.checkbox {
   border: none;
 }
 
-.presse {
-  background-color: var(--noir);
-  color: var(--blanc);
-  padding: 13px 22px;
-  font-weight: 700;
-  font-size: 15px;
-  line-height: 20px;
-  letter-spacing: 2px;
-  border: 2px solid var(--blanc);
-}
-
 .boutons5 {
   display: flex;
   gap: 10px;
@@ -650,6 +669,33 @@ input.checkbox {
   align-items: center;
   gap: 24px;
 }
+
+.contact:hover {
+  background-color: var(--blanc);
+  color: var(--noir);
+  transform: scale(1.1);
+}
+
+.p:hover {
+  color: var(--jaune-);
+  transform: scale(1);
+}
+
+.submit:hover {
+  background-color: var(--blanc);
+  color: var(--noir);
+  transform: scale(1.1);
+}
+
+.lefestival:hover {
+  color: var(--jaune-);
+  transform: scale(1.1);
+}
+
+.presse:hover {
+  color: var(--jaune-);
+  transform: scale(1.1);
+}
 @media screen and (width >=768px) {
   #popupBurger {
     display: none;
@@ -661,10 +707,15 @@ input.checkbox {
 
   .accueil {
     display: flex;
-    gap: 40px;
     align-items: center;
     justify-content: center;
     padding: 6px 24px;
+  }
+
+  .lien-accueil:hover {
+    background-color: var(--noir);
+    color: var(--jaune-);
+    transform: scale(1.1);
   }
 
   .textes {
@@ -737,6 +788,13 @@ input.checkbox {
 }
 
 @media screen and (width >=1024px) {
+  .accueil {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 24px;
+  }
+
   #popupBurger {
     display: none;
   }
@@ -749,6 +807,11 @@ input.checkbox {
   }
   h3 {
     font-size: 18px;
+  }
+
+  footer {
+    display: flex;
+    flex-direction: row;
   }
 
   .horaires {
@@ -825,6 +888,61 @@ input.checkbox {
 
   .decouvrir-festival {
     width: 60%;
+  }
+
+  .adresse-email {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+  }
+
+  .submit {
+    width: 90%;
+  }
+
+  .final-de-la-page {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    flex: 2;
+  }
+
+  .colonne {
+    align-items: center;
+    width: 100%;
+    text-align: left;
+  }
+
+  .informations {
+    display: grid;
+    grid-template-rows: 1fr;
+    justify-content: start;
+    align-items: start;
+    width: 100%;
+  }
+
+  .festivall {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .visiter {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .vousetes {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .lesboutons {
+    grid-column: 3;
+    grid-row: 1;
+    width: 90%;
+    margin-top: 0;
+  }
+  .logo-burger {
+    display: none;
   }
 }
 
