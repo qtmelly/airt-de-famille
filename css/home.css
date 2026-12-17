@@ -1,1 +1,1016 @@
-@import url("https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+button {
+  cursor: pointer;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+}
+header {
+  display: flex;
+  position: fixed;
+  font-family: "Figtree", sans-serif;
+  justify-content: space-between;
+  background-color: var(--blanc);
+  z-index: 4;
+  width: 100%;
+}
+
+.line-burger {
+  width: 40px;
+  height: 4px;
+  background-color: var(--blanc);
+}
+
+.logo-burger {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  background-color: var(--noir);
+
+  width: 20%;
+  border: none;
+}
+
+.popupactive {
+  display: flex;
+}
+.popupinactive {
+  display: none;
+}
+
+.accueil {
+  display: none;
+}
+
+#tickets {
+  background-color: var(--noir);
+  color: var(--blanc);
+  border: none;
+  height: 70%;
+  padding: 13px 45px;
+  transition: background 1s ease;
+  text-decoration: none;
+  text-align: center;
+}
+
+#tickets:hover {
+  background-color: var(--jaune-);
+  color: var(--noir);
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+}
+.home {
+  font-weight: 400;
+  font-size: 17px;
+}
+
+.video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.textes {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  position: relative;
+  gap: 20px;
+  padding: 40px 24px;
+  width: 100%;
+  margin-top: 6rem;
+}
+
+h1 {
+  font-weight: 800;
+  font-size: 20px;
+  color: var(--blanc);
+  font-family: "ExtraBold", sans-serif;
+}
+
+h2 {
+  font-family: "Permanent Marker";
+  color: var(--blanc);
+  font-size: 18px;
+}
+
+h3 {
+  color: var(--blanc);
+  font-size: 10px;
+  font-weight: 400;
+  font-family: "Figtree", sans-serif;
+}
+
+strong {
+  font-weight: 700;
+}
+
+.section1 {
+  position: relative;
+  top: 0;
+  left: 0;
+  padding-bottom: 70px;
+}
+
+.decouvrir {
+  background-color: var(--noir);
+  color: var(--blanc);
+  font-weight: 700;
+  border: none;
+  font-size: 15px;
+  font-family: "Figtree", sans-serif;
+  transition: background 1s ease;
+  z-index: 1;
+}
+
+.decouvrir:hover {
+  background-color: var(--blanc);
+  color: var(--noir);
+}
+
+
+
+.horaires {
+  background-color: var(--jaune-);
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  padding: 40px 24px;
+  gap: 30px;
+}
+
+.date {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-family: "Figtree", sans-serif;
+}
+
+.visite {
+  color: var(--noir);
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.jour {
+  color: var(--blanc);
+  background-color: var(--noir);
+  font-weight: 700;
+  font-size: 14px;
+  padding: 12px 14px;
+  text-align: center;
+  transform: rotateZ(-2deg);
+  box-shadow: 5px 5px 0px 0px #00000059;
+}
+
+.heures {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.horaire {
+  font-family: "Permanent Marker", cursive;
+  color: var(--noir);
+  font-size: 26px;
+  font-weight: 400;
+}
+
+.decembre {
+  background-color: var(--jaune-);
+  border-right: 3px solid var(--noir);
+  border-bottom: 3px solid var(--noir);
+  font-size: 18px;
+  font-weight: 800;
+  padding: 8px 10px;
+  width: max-content;
+}
+
+.noel {
+  font-size: 18px;
+  font-weight: 800;
+  background-color: var(--vert);
+  color: var(--blanc);
+  padding: 8px 10px;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  width: max-content;
+}
+
+.joursetheures {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.joursetheures p {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.joursetheures strong {
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.semaine {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.reservation {
+  display: flex;
+  flex-direction: column;
+  font-family: "Figtree", sans-serif;
+  gap: 20px;
+  padding: 20px 50px;
+  align-items: flex-start;
+  background-color: var(--jaune-);
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+}
+
+.toutes-info {
+  font-family: "Figtree", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  background-color: var(--noir);
+  letter-spacing: 2px;
+  padding: 12px 20px;
+  text-align: center;
+  border: none;
+  color: var(--blanc);
+  transition: background 1s ease;
+}
+
+.toutes-info:hover {
+  background-color: var(--jaune-);
+  color: var(--blanc);
+}
+
+.bas {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.reserve {
+  font-family: "Figtree", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  background-color: var(--noir);
+  letter-spacing: 2px;
+  padding: 13px 22px;
+  text-align: center;
+  color: var(--blanc);
+  border: none;
+  transition:
+    transform 0.4s ease,
+    background-color 0.4s ease,
+    color 0.4s ease;
+}
+
+.reserve:hover {
+  background-color: var(--blanc);
+  color: var(--noir);
+  transform: scale(1.1);
+}
+
+.perrache {
+  color: var(--noir);
+  font-weight: 600;
+  font-size: 24px;
+}
+
+.bleu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 24px;
+  background-color: var(--bleu);
+}
+
+.nuages {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 0 5%;
+}
+
+.nuage-gauche {
+  width: 50%;
+  margin-top: 50px;
+}
+
+.nuage-droite {
+  width: 40%;
+  margin-top: 10px;
+}
+
+.agenda {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 26px;
+}
+
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px 22px;
+}
+
+.etiquette {
+  padding: 10px 18px;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  color: var(--noir);
+  font-size: 17px;
+  font-weight: 800;
+  text-decoration: none;
+  font-family: "Figtree", sans-serif;
+}
+
+.agenda-texte {
+  font-family: "Permanent Marker", cursive;
+  color: var(--noir);
+  font-size: 38px;
+  font-weight: 400;
+}
+
+.agenda-phrase {
+  font-family: "Figtree", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  width: 90%;
+}
+
+.jeunesse {
+  background-color: var(--jaune-);
+}
+
+.initiation {
+  background-color: var(--vert);
+  color: var(--blanc);
+}
+
+.drink {
+  background-color: var(--rose);
+}
+
+.custom {
+  background-color: var(--violet);
+  color: var(--blanc);
+}
+
+.live {
+  background-color: var(--rose);
+}
+
+.brunchs {
+  background-color: var(--rouge-orange);
+  color: var(--blanc);
+}
+
+.decouvrirr {
+  padding: 13px 22px;
+  border: none;
+  background-color: var(--blanc);
+  font-family: "Figtree", sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  box-shadow: 5px 0px 0px 0px #00000059;
+  transition:
+    transform 0.4s ease,
+    background-color 0.4s ease,
+    color 0.4s ease;
+}
+
+.rose {
+  background-color: var(--rose);
+  font-family: "Figtree", sans-serif;
+  font-weight: 700;
+  color: var(--noir);
+  padding: 40px 24px;
+}
+
+.liste-artistes {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid var(--noir);
+  width: 100%;
+}
+
+.liste {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  list-style-type: none;
+}
+
+.edition-artistes {
+  color: var(--blanc);
+  background-color: var(--noir);
+  font-family: "Figtree", sans-serif;
+  text-align: start;
+  font-size: 20px;
+  font-weight: 700;
+  padding: 14px 16px;
+}
+
+.chaque-artiste {
+  background-color: var(--blanc);
+  border: 1px solid var(--noir);
+  padding: 12px 10px;
+}
+
+.artistes {
+  font-family: "Figtree", sans-serif;
+  color: var(--noir);
+  font-size: 30px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.yellow {
+  background-color: var(--jaune-);
+}
+
+.gris-clair {
+  background-color: var(--gris-clair);
+}
+
+.black1 {
+  background-color: var(--noir);
+}
+
+.green {
+  background-color: var(--vert);
+}
+
+.pink {
+  background-color: var(--rose);
+}
+
+.pinkk {
+  background-color: var(--rose);
+}
+
+.purple {
+  background-color: var(--violet);
+}
+
+.pink-fonce {
+  background-color: var(--rouge-orange);
+}
+
+.festival {
+  display: flex;
+  flex-direction: column;
+  padding: 40px 24px;
+  gap: 20px;
+}
+
+.visuel {
+  position: relative;
+  width: max-content;
+}
+
+.legende {
+  position: absolute;
+  color: var(--blanc);
+  background-color: var(--noir);
+  bottom: 5px;
+  max-width: 50%;
+  left: 6px;
+  padding: 4px 8px;
+  border: none;
+  font-size: 11px;
+  font-family: "Figtree", sans-serif;
+}
+
+.logo-festival {
+  max-width: 100%;
+}
+
+.festival-contenu {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: var(--gris-foncé);
+  font-family: "Figtree", sans-serif;
+}
+
+.decouvrir-festival {
+  padding: 13px 22px;
+  background-color: var(--jaune-);
+  color: var(--noir);
+  border: none;
+  width: 80%;
+  font-size: 15px;
+  font-weight: 700;
+  transition:
+    transform 0.4s ease,
+    background-color 0.4s ease,
+    color 0.4s ease;
+}
+
+footer {
+  background-color: var(--noir);
+  padding: 40px 24px;
+}
+
+.adresse-email {
+  padding: 40px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  font-family: "Figtree", sans-serif;
+}
+
+.actualite {
+  color: var(--blanc);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+input.e-mail {
+  background-color: var(--noir);
+  border: none;
+  border-bottom: 1px solid var(--blanc);
+  padding: 8px;
+  gap: 8px;
+  width: 100%;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+input.e-mail::placeholder {
+  color: var(--blanc);
+}
+
+.boitemail {
+  display: flex;
+  flex-direction: column;
+  color: var(--blanc);
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.pub {
+  display: flex;
+  flex-direction: row;
+  font-family: "Figtree", sans-serif;
+  gap: 8px;
+}
+
+input.checkbox {
+  background-color: var(--blanc);
+  border: none;
+  width: 14px;
+  height: 14px;
+}
+
+.submit {
+  background-color: var(--jaune-);
+  color: var(--noir);
+  letter-spacing: 2px;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 13px 22px;
+  border: none;
+  transition:
+    transform 0.4s ease,
+    background-color 0.4s ease,
+    color 0.4s ease;
+}
+
+.informations {
+  font-family: "Figtree", sans-serif;
+  padding: 40px 24px;
+}
+.colonne {
+  display: grid;
+  gap: 32px;
+}
+
+.boite {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.lefestival {
+  font-family: "Figtree", sans-serif;
+  color: var(--blanc);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+  transition:
+    transform 0.4s ease,
+    background-color 0.4s ease,
+    color 0.4s ease;
+}
+
+.p {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: var(--blanc);
+  font-weight: 300;
+  font-size: 15px;
+  line-height: 22px;
+  letter-spacing: 1.08px;
+  transition:
+    transform 0.4s ease,
+    background-color 0.4s ease,
+    color 0.4s ease;
+}
+
+.lesboutons {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 60%;
+  margin-top: 30px;
+}
+
+.contact {
+  background-color: var(--jaune-);
+  color: var(--noir);
+  padding: 13px 22px;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: none;
+  transition:
+    transform 0.4s ease,
+    background-color 0.4s ease,
+    color 0.4s ease;
+}
+
+.presse {
+  background-color: var(--noir);
+  color: var(--blanc);
+  padding: 13px 22px;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: 2px solid var(--blanc);
+  transition:
+    transform 0.4s ease,
+    background-color 0.4s ease,
+    color 0.4s ease;
+}
+
+.boutons5 {
+  display: flex;
+  gap: 10px;
+}
+
+.boitecarre {
+  background-color: var(--noir);
+  color: var(--blanc);
+  padding: 8px;
+  border: 1px solid var(--blanc);
+  font-weight: 700;
+  font-size: 11px;
+  line-height: 14px;
+  letter-spacing: 1.5px;
+}
+
+.final-de-la-page {
+  background-color: var(--noir);
+  display: flex;
+  flex-direction: column;
+  font-family: "Figtree", sans-serif;
+  color: var(--blanc);
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 19px;
+  gap: 10px;
+  padding: 40px 24px;
+}
+
+.logo-footer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 24px;
+}
+
+.footer-bas {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+.contact:hover {
+  background-color: var(--blanc);
+  color: var(--noir);
+  transform: scale(1.1);
+}
+
+.p:hover {
+  color: var(--jaune-);
+  transform: scale(1);
+}
+
+.submit:hover {
+  background-color: var(--blanc);
+  color: var(--noir);
+  transform: scale(1.1);
+}
+
+.lefestival:hover {
+  color: var(--jaune-);
+  transform: scale(1.1);
+}
+
+.presse:hover {
+  color: var(--jaune-);
+  transform: scale(1.1);
+}
+.decouvrir-festival:hover {
+  background-color: var(--noir);
+  color: var(--jaune-);
+  transform: scale(1.1);
+}
+
+.decouvrirr:hover {
+  background-color: var(--blanc);
+  color: var(--jaune-);
+  transform: scale(1.1);
+}
+
+@media screen and (width >=768px) {
+  #popupBurger {
+    display: none;
+  }
+
+  .logo-burger {
+    display: none;
+  }
+
+  .accueil {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 24px;
+  }
+
+  .textes {
+    width: 100%;
+    gap: 10px;
+    padding: 40px 24px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+  h2 {
+    font-size: 40px;
+  }
+  h3 {
+    font-size: 18px;
+  }
+  .decouvrir {
+    padding: 16px 30px;
+  }
+  .video {
+    position: absolute;
+  }
+
+  .section1 {
+    padding-bottom: 90px;
+  }
+
+  .semaine {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .joursetheures {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .etiquette {
+    font-size: 16px;
+    padding: 10px 16px;
+  }
+  .liste {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .pinkk {
+    border: none;
+  }
+
+  .festival {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .decouvrir-festival {
+    width: 50%;
+  }
+
+  .submit {
+    width: 50%;
+  }
+
+  .colonne {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+  }
+
+  .lesboutons {
+    width: 100%;
+  }
+}
+
+@media screen and (width >=1024px) {
+  #popupBurger {
+    display: none;
+  }
+  .textes {
+    width: 80%;
+    padding: 60px 114px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+  h2 {
+    font-size: 25px;
+  }
+  h3 {
+    font-size: 18px;
+  }
+
+  .horaires {
+    display: flex;
+    flex-direction: row;
+    padding: 120px 145px;
+  }
+
+  .date {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    width: 50%;
+  }
+
+  .semaine {
+    width: 100%;
+    gap: 50px;
+  }
+
+  .visite {
+    font-size: 55px;
+  }
+
+  .joursetheures p {
+    justify-content: space-between;
+    width: 120%;
+  }
+
+  .bas {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+    width: 100%;
+  }
+  .categories {
+    max-width: 850px;
+  }
+
+  .etiquette {
+    font-size: 20px;
+    padding: 12px 24px;
+  }
+
+  .nuage-gauche {
+    width: 40%;
+    margin-top: 10px;
+  }
+
+  .nuage-droite {
+    width: 50%;
+    margin-top: 50px;
+  }
+
+  .liste {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+
+  .festival {
+    flex-direction: row;
+    align-items: center;
+    padding: 60px 64px;
+  }
+
+  .visuel {
+    flex: 1;
+  }
+
+  .festival-contenu {
+    flex: 1;
+    align-items: flex-start;
+  }
+
+  .decouvrir-festival {
+    width: 60%;
+  }
+
+  footer {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .adresse-email {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+  }
+
+  .submit {
+    width: 90%;
+  }
+
+  .final-de-la-page {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    flex: 2;
+  }
+
+  .colonne {
+    align-items: center;
+    width: 100%;
+    text-align: left;
+  }
+
+  .informations {
+    display: grid;
+    grid-template-rows: 1fr;
+    justify-content: start;
+    align-items: start;
+    width: 100%;
+  }
+
+  .festivall {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .visiter {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .vousetes {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .lesboutons {
+    grid-column: 3;
+    grid-row: 1;
+    width: 90%;
+    margin-top: 0;
+  }
+  .logo-burger {
+    display: none;
+  }
+}
