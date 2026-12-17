@@ -35,6 +35,7 @@ header {
   background-color: var(--blanc);
   z-index: 4;
   width: 100%;
+<<<<<<< HEAD
 }
 
 .popupactive {
@@ -76,6 +77,8 @@ header {
 }
 .popupinactive {
   display: none;
+=======
+>>>>>>> 86aff4e04c71ac4a21339498df9ce9a238e21d98
 }
 
 .accueil {
@@ -107,9 +110,70 @@ main {
   font-size: 17px;
 }
 
+<<<<<<< HEAD
 footer {
   background-color: var(--noir);
   padding: 40px 24px;
+=======
+.video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.textes {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  position: relative;
+  gap: 20px;
+  padding: 40px 24px;
+  width: 100%;
+}
+
+h1 {
+  font-weight: 800;
+  font-size: 20px;
+  color: var(--blanc);
+  font-family: "ExtraBold", sans-serif;
+}
+
+h2 {
+  font-family: "Permanent Marker";
+  color: var(--blanc);
+  font-size: 18px;
+}
+
+h3 {
+  color: var(--blanc);
+  font-size: 10px;
+  font-weight: 400;
+  font-family: "Figtree", sans-serif;
+}
+
+strong {
+  font-weight: 700;
+}
+
+.section1 {
+  position: relative;
+  top: 0;
+  left: 0;
+  padding-bottom: 70px;
+}
+
+.decouvrir {
+  background-color: var(--noir);
+  color: var(--blanc);
+  font-weight: 700;
+  border: none;
+  font-size: 15px;
+  font-family: "Figtree", sans-serif;
+  transition: background 1s ease;
+  z-index: 1;
+>>>>>>> 86aff4e04c71ac4a21339498df9ce9a238e21d98
 }
 
 .adresse-email {
@@ -127,7 +191,73 @@ footer {
   line-height: 19px;
 }
 
+<<<<<<< HEAD
 input.e-mail {
+=======
+.decembre {
+  background-color: var(--jaune-);
+  border-right: 3px solid var(--noir);
+  border-bottom: 3px solid var(--noir);
+  font-size: 18px;
+  font-weight: 800;
+  padding: 8px 10px;
+  width: max-content;
+}
+
+.noel {
+  font-size: 18px;
+  font-weight: 800;
+  background-color: var(--vert);
+  color: var(--blanc);
+  padding: 8px 10px;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  width: max-content;
+}
+
+.joursetheures {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.joursetheures p {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.joursetheures strong {
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.semaine {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.reservation {
+  display: flex;
+  flex-direction: column;
+  font-family: "Figtree", sans-serif;
+  gap: 20px;
+  padding: 20px 50px;
+  align-items: flex-start;
+  background-color: var(--jaune-);
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+}
+
+.toutes-info {
+  font-family: "Figtree", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+>>>>>>> 86aff4e04c71ac4a21339498df9ce9a238e21d98
   background-color: var(--noir);
   border: none;
   border-bottom: 1px solid var(--blanc);
@@ -299,10 +429,286 @@ input.checkbox {
 .footer-bas {
   display: flex;
   flex-direction: column;
+<<<<<<< HEAD
   align-items: flex-start;
   gap: 16px;
+=======
+  border: 2px solid var(--noir);
+  width: 100%;
 }
 
+.liste {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  list-style-type: none;
+}
+
+.edition-artistes {
+  color: var(--blanc);
+  background-color: var(--noir);
+  font-family: "Figtree", sans-serif;
+  text-align: start;
+  font-size: 20px;
+  font-weight: 700;
+  padding: 14px 16px;
+}
+
+.chaque-artiste {
+  background-color: var(--blanc);
+  border: 1px solid var(--noir);
+  padding: 12px 10px;
+}
+
+.artistes {
+  font-family: "Figtree", sans-serif;
+  color: var(--noir);
+  font-size: 30px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.yellow {
+  background-color: var(--jaune-);
+}
+
+.gris-clair {
+  background-color: var(--gris-clair);
+}
+
+.black1 {
+  background-color: var(--noir);
+}
+
+.green {
+  background-color: var(--vert);
+}
+
+.pink {
+  background-color: var(--rose);
+}
+
+.pinkk {
+  background-color: var(--rose);
+}
+
+.purple {
+  background-color: var(--violet);
+}
+
+.pink-fonce {
+  background-color: var(--rouge-orange);
+}
+
+.festival {
+  display: flex;
+  flex-direction: column;
+  padding: 40px 24px;
+  gap: 20px;
+}
+
+.visuel {
+  position: relative;
+  width: max-content;
+}
+
+.legende {
+  position: absolute;
+  color: var(--blanc);
+  background-color: var(--noir);
+  bottom: 5px;
+  max-width: 50%;
+  left: 6px;
+  padding: 4px 8px;
+  border: none;
+  font-size: 11px;
+  font-family: "Figtree", sans-serif;
+}
+
+.logo-festival {
+  max-width: 100%;
+}
+
+.festival-contenu {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: var(--gris-foncé);
+  font-family: "Figtree", sans-serif;
+}
+
+.decouvrir-festival {
+  padding: 13px 22px;
+  background-color: var(--jaune-);
+  color: var(--noir);
+  border: none;
+  width: 80%;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+footer {
+  background-color: var(--noir);
+}
+
+.adresse-email {
+  padding: 40px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  font-family: "Figtree", sans-serif;
+}
+
+.actualite {
+  color: var(--blanc);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+input.e-mail {
+  background-color: var(--noir);
+  border: none;
+  border-bottom: 1px solid var(--blanc);
+  padding: 8px;
+  gap: 8px;
+  width: 100%;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+input.e-mail::placeholder {
+  color: var(--blanc);
+>>>>>>> 86aff4e04c71ac4a21339498df9ce9a238e21d98
+}
+
+.boitemail {
+  display: flex;
+  flex-direction: column;
+  color: var(--blanc);
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.pub {
+  display: flex;
+  flex-direction: row;
+  font-family: "Figtree", sans-serif;
+  gap: 8px;
+}
+
+input.checkbox {
+  background-color: var(--blanc);
+  border: none;
+  width: 14px;
+  height: 14px;
+}
+
+.submit {
+  background-color: var(--jaune-);
+  color: var(--noir);
+  letter-spacing: 2px;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 13px 22px;
+  border: none;
+}
+
+.informations {
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr;
+  font-family: "Figtree", sans-serif;
+  padding: 40px 24px;
+  gap: 40px;
+}
+
+.boite {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.lefestival {
+  font-family: "Figtree", sans-serif;
+  color: var(--blanc);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.p {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: var(--blanc);
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 22px;
+  letter-spacing: 1.08px;
+}
+
+.lesboutons {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 60%;
+}
+
+.contact {
+  background-color: var(--jaune-);
+  color: var(--noir);
+  padding: 13px 22px;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: none;
+}
+
+.presse {
+  background-color: var(--noir);
+  color: var(--blanc);
+  padding: 13px 22px;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: 2px solid var(--blanc);
+}
+
+.boutons5 {
+  display: flex;
+  gap: 10px;
+}
+
+.boitecarre {
+  background-color: var(--noir);
+  color: var(--blanc);
+  padding: 8px;
+  border: 1px solid var(--blanc);
+  font-weight: 700;
+  font-size: 11px;
+  line-height: 14px;
+  letter-spacing: 1.5px;
+}
+
+.final-de-la-page {
+  display: flex;
+  flex-direction: column;
+  color: var(--blanc);
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 19px;
+  gap: 10px;
+}
+
+.logo-footer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 24px;
+}
 @media screen and (width >=768px) {
   #popupBurger {
     display: none;
@@ -319,6 +725,77 @@ input.checkbox {
     justify-content: center;
     padding: 6px 24px;
   }
+<<<<<<< HEAD
+=======
+
+  .textes {
+    width: 100%;
+    gap: 10px;
+    padding: 40px 24px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+  h2 {
+    font-size: 40px;
+  }
+  h3 {
+    font-size: 18px;
+  }
+  .decouvrir {
+    padding: 16px 30px;
+  }
+  .video {
+    position: absolute;
+  }
+
+  .section1 {
+    padding-bottom: 90px;
+  }
+
+  .semaine {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .joursetheures {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .etiquette {
+    font-size: 16px;
+    padding: 10px 16px;
+  }
+  .liste {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .pinkk {
+    border: none;
+  }
+
+  .festival {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .decouvrir-festival {
+    width: 50%;
+  }
+
+  .submit {
+    width: 50%;
+  }
+
+  .informations {
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+  }
+>>>>>>> 86aff4e04c71ac4a21339498df9ce9a238e21d98
 }
 
 @media screen and (width >=1024px) {
@@ -326,7 +803,103 @@ input.checkbox {
     display: none;
   }
 
+<<<<<<< HEAD
   .logo-burger {
     display: none;
+=======
+  h1 {
+    font-size: 30px;
+  }
+  h2 {
+    font-size: 25px;
+  }
+  h3 {
+    font-size: 18px;
+  }
+
+  .horaires {
+    display: flex;
+    flex-direction: row;
+    padding: 120px 145px;
+  }
+
+  .date {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    width: 50%;
+  }
+
+  .semaine {
+    width: 100%;
+    gap: 50px;
+  }
+
+  .visite {
+    font-size: 55px;
+  }
+
+  .joursetheures p {
+    justify-content: space-between;
+    width: 120%;
+  }
+
+  .bas {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+    width: 100%;
+  }
+  .categories {
+    max-width: 850px;
+  }
+
+  .etiquette {
+    font-size: 20px;
+    padding: 12px 24px;
+  }
+
+  .nuage-gauche {
+    width: 40%;
+    margin-top: 10px;
+  }
+
+  .nuage-droite {
+    width: 50%;
+    margin-top: 50px;
+  }
+
+  .liste {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+
+  .festival {
+    flex-direction: row;
+    align-items: center;
+    padding: 60px 64px;
+  }
+
+  .visuel {
+    flex: 1;
+  }
+
+  .festival-contenu {
+    flex: 1;
+    align-items: flex-start;
+  }
+
+  .decouvrir-festival {
+    width: 60%;
+  }
+}
+
+@media screen and (width >= 1578px) {
+  .legende {
+    bottom: 5%;
+    max-width: 100%;
+    left: 32%;
+    padding: 4px 8px;
+>>>>>>> 86aff4e04c71ac4a21339498df9ce9a238e21d98
   }
 }
